@@ -1,6 +1,6 @@
 # multi-service-application
 
-This is based off the DevOps Roadmap Project [Blue Green Deployment](https://roadmap.sh/projects/multiservice-docker)
+This is based off the DevOps Roadmap Project [Multi-Service Application](https://roadmap.sh/projects/multiservice-docker)
 
 Setup a multi-service optimized docker implementation
 
